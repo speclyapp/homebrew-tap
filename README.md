@@ -27,4 +27,12 @@ brew upgrade --cask speclyapp/tap/specly
 brew uninstall --cask specly
 ```
 
+## Unsigned Preview Note
+
+`v0.x` preview builds are currently ad-hoc signed (not yet notarized with an Apple Developer ID). If macOS Gatekeeper blocks the first launch, run once after installing:
+
+```bash
+xattr -cr /Applications/Specly.app
+```
+
 *Requires macOS 14+ (Sonoma or later) on Apple Silicon (`arm64`).*

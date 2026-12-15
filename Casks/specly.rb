@@ -4,7 +4,7 @@ cask "specly" do
 
   url "https://github.com/speclyapp/specly/releases/download/v#{version}/Specly-#{version}-arm64.dmg"
   name "Specly"
-  desc "Native macOS API client with live OpenAPI validation, Capture Proxy, and MCP"
+  desc "Native API client with live OpenAPI validation, Capture Proxy, and MCP"
   homepage "https://specly.app/"
 
   livecheck do
@@ -12,8 +12,8 @@ cask "specly" do
     strategy :github_latest
   end
 
-  depends_on macos: :sonoma
   depends_on arch: :arm64
+  depends_on macos: :sonoma
 
   app "Specly.app"
 

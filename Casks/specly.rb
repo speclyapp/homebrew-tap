@@ -1,6 +1,6 @@
 cask "specly" do
-  version "0.4.1"
-  sha256 "9b04aa85cfbaa0bba67c3137fba905befa6658540fb587dc3f31179127d81c2d"
+  version "0.5.0"
+  sha256 "4b5ed1be5af861771e9d39cae4291ff9442de4dfb2442708cbd152dc8475bc69"
 
   url "https://github.com/speclyapp/specly/releases/download/v#{version}/Specly-#{version}-arm64.dmg"
   name "Specly"

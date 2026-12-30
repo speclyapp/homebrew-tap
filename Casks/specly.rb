@@ -1,6 +1,6 @@
 cask "specly" do
   version "0.6.2"
-  sha256 "e5846dc670f6aaa29d0bee51c6421818de2bba35c189bef5d7686d22457b73bd"
+  sha256 "6bca724412a7faa5cb090b1aaae79bdf6795f7283e877e5db3d362d7ca7b8a65"
 
   url "https://github.com/speclyapp/specly/releases/download/v#{version}/Specly-#{version}-arm64.dmg"
   name "Specly"
@@ -23,11 +23,4 @@ cask "specly" do
     "~/Library/Preferences/dev.specly.app.plist",
     "~/Library/Saved Application State/dev.specly.app.savedState",
   ]
-
-  caveats <<~EOS
-    Specly v0.x preview releases are currently ad-hoc signed (not yet Apple notarized).
-    If macOS Gatekeeper blocks the first launch, clear the quarantine attribute once:
-
-      xattr -cr /Applications/Specly.app
-  EOS
 end
